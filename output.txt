@@ -1,0 +1,12 @@
+Total passengers: 891
+Survived: 342
+Survival rate: 38.4 %
+
+Survival rate by sex:
+  female: 74.2 % of 314 passengers
+  male: 18.9 % of 577 passengers
+
+Survival rate by class:
+  Class 1: 63.0 % of 216 passengers
+  Class 2: 47.3 % of 184 passengers
+  Class 3: 24.2 % of 491 passengers
